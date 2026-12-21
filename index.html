@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="zh-Hant-TW">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="下載《萬人之上》單機版。在棋盤上買地、設廠、接單，挑戰四位電腦對手。提供 Windows 64 位元與 Mac 通用版。">
+<meta name="theme-color" content="#101b27">
+<meta property="og:title" content="萬人之上｜金融教育棋盤遊戲">
+<meta property="og:description" content="Windows、Mac 單機版下載。解壓後即可離線遊玩，免註冊。">
+<meta property="og:image" content="https://eric920418.github.io/board-game-download/dice.webp">
+<title>萬人之上｜單機遊戲下載</title>
+<link rel="icon" href="dice.png" type="image/png">
+<style>
+:root{color-scheme:dark;--ink:#0d1622;--paper:#f5f0e3;--gold:#f0cd87;--soft:#bbc8d4;--line:#354451;--serif:"Songti TC","Noto Serif TC","PMingLiU",serif}
+*{box-sizing:border-box}
+body{margin:0;background:radial-gradient(ellipse at 72% 18%,#20384c 0,transparent 49%),var(--ink);color:var(--paper);font:16px/1.7 "PingFang TC","Microsoft JhengHei",sans-serif;min-height:100vh}
+main{width:min(1100px,90%);margin:auto;padding:0 0 34px}
+a,button{color:inherit;text-underline-offset:4px}
+a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid #fff3c5;outline-offset:5px}
+header,footer,.share,.mark,.links a,.links,.quick{display:flex;align-items:center}
+header,footer{justify-content:space-between;color:var(--soft);gap:12px}
+header{padding:21px 0;border-bottom:1px solid var(--line)}
+.mark{font-weight:600;letter-spacing:.12em;font-size:15px;gap:10px}
+.mark img{width:38px;height:38px}
+.share{gap:9px;border:none;cursor:pointer;font:inherit;font-size:15px;padding:8px 0 8px 12px;background:none}
+.share:hover,summary:hover,footer a:hover{color:var(--gold)}
+svg{width:20px;height:20px;flex-shrink:0}
+.hero{display:grid;grid-template-columns:56% 44%;align-items:center;position:relative;padding:55px 0 57px;isolation:isolate}
+[hidden]{display:none}.cover{height:auto;grid-column:2;grid-row:1;display:block;width:100%;max-width:470px;justify-self:end;filter:drop-shadow(0 15px 28px #070d184d)}
+.pitch{grid-column:1;grid-row:1}
+.mode{font-size:15px;letter-spacing:.13em;color:var(--gold);display:flex;align-items:center;gap:12px}
+.mode:before{content:"";height:1px;width:37px;background:var(--gold)}
+h1,h2,p{margin:0}
+h1{font-family:var(--serif);font-size:clamp(64px,7.3vw,98px);font-weight:700;letter-spacing:.1em;line-height:1.2;margin:12px 0 18px;text-shadow:0 4px 15px #080e1955}
+.pitch p{font-size:clamp(17px,1.5vw,20px);line-height:1.8;letter-spacing:.015em}
+.links{align-items:stretch;gap:14px;margin:34px 0 15px;max-width:575px}
+.links a{flex:1;justify-content:center;gap:12px;text-decoration:none;padding:15px 10px 14px;border:1px solid var(--gold);background:var(--gold);color:#101b29;border-radius:6px;transition:transform .16s ease-out,background .16s ease-out}
+.links a:last-child{color:var(--paper);background:#172839;border-color:#a69267}
+.links a:hover{background:#ffdea3;transform:translateY(-2px)}
+.links a:last-child:hover{background:#253d53}
+.links a:active{transform:translateY(1px)}
+.links b,.links small{display:block;line-height:1.55}
+.links b{font-size:19px;letter-spacing:.01em}
+.links small{font-size:14px;font-weight:400}
+.links svg{width:24px;height:24px}
+.hint{font-size:15px;color:var(--soft)}
+.mobile{display:none}
+h2{font-family:var(--serif);font-size:28px;color:var(--gold);margin-bottom:13px;letter-spacing:.04em}
+.instructions{border-block:1px solid var(--line);padding:32px 0;display:grid;grid-template-columns:1fr 1fr;gap:8%}
+.instructions p{font-size:16px;line-height:1.9;color:#e6e9e8}
+.instructions .hint{margin-top:9px;color:var(--soft);font-size:14px}
+.quick{margin:26px 0;gap:23px;color:#d7e1e8}
+.quick b{color:var(--gold);white-space:nowrap}
+kbd{font:inherit;color:var(--paper);border-bottom:1px solid #c4a86e}
+details{border-top:1px solid var(--line);padding:18px 0;color:var(--soft);font-size:14px}
+summary{cursor:pointer;max-width:max-content;padding:3px 0}
+details p{margin:14px 0}
+code{font-size:.94em;overflow-wrap:anywhere;letter-spacing:0}
+footer{font-size:13px;border-top:1px solid var(--line);padding-top:18px;flex-wrap:wrap}
+#copyTip{overflow-wrap:anywhere;text-align:right;color:var(--gold);font-size:14px}
+#copyTip:not(:empty){padding-top:12px}
+@media(max-width:980px){.hero{grid-template-columns:60% 40%;padding:55px 0}.links a{gap:8px}.links b{font-size:17px}.links small{font-size:13px}.pitch p{font-size:16px}.instructions{gap:6%}}
+@media(max-width:790px){main{width:min(91%,570px)}header{padding:13px 0}.hero{display:flex;flex-direction:column;padding:24px 0 34px;align-items:stretch}.pitch{display:contents}.mode{order:-3;margin:7px 0 2px;font-size:13px}.mode:before{width:18px}h1{order:-2;font-size:clamp(40px,10vw,67px);letter-spacing:.045em;margin:10px 0 29px}.cover{width:30%;height:auto;position:absolute;right:0;top:6px;max-width:151px;z-index:-1}.links{margin:23px 0 12px;gap:10px}.links a{padding:15px 6px}.links svg{width:19px}.links b{font-size:16px}.links small{font-size:12px}.mobile{display:block;margin-top:6px}.hint{font-size:14px}.instructions{grid-template-columns:1fr;padding:24px 0;gap:24px}.instructions p{font-size:15px}h2{font-size:24px;margin-bottom:6px}.quick{display:block;font-size:15px;margin:20px 0}.quick b{display:block;margin-bottom:5px}.mark{font-size:13px;letter-spacing:.04em;gap:6px}.mark img{width:30px;height:30px}.share{font-size:14px}}
+@media(max-width:465px){.links{flex-direction:column;align-items:stretch}.links a{justify-content:flex-start;gap:12px;padding:16px}.links a span{display:flex;justify-content:space-between;align-items:center;flex:1;gap:4px}.links svg{width:20px}.links small{font-size:13px}.pitch p{font-size:15px}.links b{font-size:16px}}
+@media(max-width:355px){.links small{font-size:11px}.links a{gap:7px;padding:13px 9px}h1{font-size:37px}.cover{top:14px}}
+@media(prefers-reduced-motion:reduce){.links a{transition:none}}
+</style>
+</head>
+<body>
+<main>
+<header>
+<div class="mark"><img src="dice.png" alt="">金融教育棋盤遊戲</div>
+<button class="share" id="copy" type="button" hidden><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><rect x="8" y="8" width="12" height="13" rx="2"/><path d="M15 5V4a1 1 0 0 0-1-1H5a2 2 0 0 0-2 2v10a1 1 0 0 0 1 1h1"/></svg><span>複製下載頁網址</span></button>
+</header>
+<p id="copyTip" role="status"></p>
+<section class="hero" aria-labelledby="title">
+<div class="pitch">
+<div class="mode">單機商機版</div>
+<h1 id="title">萬人之上</h1>
+<p>和四位電腦對手競爭。買地蓋廠，還是接單？<br>把握每一輪商機，成為最後一位沒破產的玩家。</p>
+<div class="links">
+<a id="windows" href="https://github.com/Eric920418/board-game-download/releases/download/v2026.12.20/Monopoly-Offline-Windows-x64.zip"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M2 2h9v9H2zm11 0h9v9h-9zM2 13h9v9H2zm11 0h9v9h-9z"/></svg><span><b>下載 Windows 版</b><small>x64　ZIP 1.26 GB</small></span></a>
+<a id="mac" href="https://github.com/Eric920418/board-game-download/releases/download/v2026.12.20/Monopoly-Offline-Mac.zip"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M16.9 12.6c0-2.5 2-3.8 2.1-3.9-1.1-1.7-2.9-1.9-3.5-1.9-1.5-.2-2.9.9-3.7.9-.7 0-1.9-.9-3.2-.9C6.9 6.8 5.2 7.9 4.3 9.5c-1.9 3.2-.4 8.1 1.4 10.7.9 1.2 1.8 2.5 3.1 2.4 1.2 0 1.7-.8 3.2-.8s1.9.8 3.2.8c1.4 0 2.2-1.2 3-2.4.9-1.4 1.4-2.7 1.4-2.8-.1 0-2.7-1.1-2.7-4.8zM14.4 5c.8-1 1.4-2.3 1.3-3.6-1.2 0-2.6.8-3.4 1.7-.7.9-1.4 2.2-1.3 3.5 1.3.1 2.6-.6 3.4-1.6z"/></svg><span><b>下載 Mac 版</b><small>通用版　ZIP 1.26 GB</small></span></a>
+</div>
+<div class="hint">選一個版本，完整解壓後即可離線遊玩。免註冊。<span class="mobile">僅支援電腦。可複製網址到電腦開啟。</span></div>
+</div>
+<img class="cover" fetchpriority="high" src="dice.webp" alt="" width="800" height="800">
+</section>
+<section class="instructions" aria-label="開啟遊戲的方法">
+<div><h2>Windows</h2><p>對 ZIP 按右鍵，選「解壓縮全部」。進入解壓後的資料夾，雙擊 <strong>Monopoly-Offline.exe</strong>。請保留旁邊的資料夾與檔案。</p><p class="hint">適用於 Windows x64。試玩版沒有發行者簽章，系統可能顯示提醒。</p></div>
+<div><h2>macOS</h2><p>雙擊 ZIP 解壓縮，把 <strong>Monopoly-Offline.app</strong> 拖到「應用程式」後開啟。首次啟動可能需要等一下。</p><p class="hint">支援 Apple 晶片與 Intel。試玩版尚未經 Apple 公證。若系統無法驗證開發者，請先確認來源，並參閱 <a href="https://support.apple.com/zh-tw/102445" rel="noopener noreferrer" target="_blank">Apple 開啟說明</a>。</p></div>
+</section>
+<div class="quick"><b>第一局怎麼玩？</b><span>沒有待確認的操作時，按 <kbd>空白鍵</kbd> 準備並擲骰，落地後自己選擇。按 <kbd>H</kbd> 看手牌，按 <kbd>F2</kbd> 查看本局收支和商機損益。</span></div>
+<details><summary>下載遇到問題或想核對檔案？</summary><p>請預留至少 4 GB 空間，下載完成後再解壓。若網路連線中斷，可改用穩定的網路，從 <a href="https://github.com/Eric920418/board-game-download/releases/tag/v2026.12.20">備用下載頁</a> 選擇相同版本。若系統提示惡意軟體或檔案已損壞，請勿執行。學校管理的電腦請遵循校方規定。</p>
+<p>Windows 版 SHA-256<br><code>362fb5e8475e81fbef138c7f17043dc9133429cda62d8436fd2d44bc92dad1c6</code></p>
+<p>Mac 版 SHA-256<br><code>c5d87aedf2e77860964c02e9804d2eb6d8e9511ac87736e20e22532583c3b311</code></p>
+</details>
+<footer><span>單機版 2026.12.20</span><span>使用虛擬資金與簡化的金融規則，僅供教學體驗。</span></footer>
+</main>
+<script>
+const btn=document.getElementById("copy"),tip=document.getElementById("copyTip");
+btn.hidden=false;
+btn.addEventListener("click",async()=>{
+ const url="https://eric920418.github.io/board-game-download/";
+ try{await navigator.clipboard.writeText(url);tip.textContent="已複製下載頁網址，可以分享給同學。"}
+ catch(err){tip.textContent="無法自動複製（"+String(err)+"），請手動複製 "+url;}
+});
+</script>
+</body></html>
